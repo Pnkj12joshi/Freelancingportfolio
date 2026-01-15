@@ -2,9 +2,9 @@ import { useEffect } from "react";
 import AOS from "aos";
 import "aos/dist/aos.css";
 
-// React Icons
-import { FaReact, FaNodeJs, FaStripe, FaExternalLinkAlt } from "react-icons/fa";
-import { SiMongodb, SiExpress, SiTailwindcss } from "react-icons/si";
+// Icons
+import { FaWordpress, FaExternalLinkAlt } from "react-icons/fa";
+import { SiTailwindcss, SiHtml5, SiCss3 } from "react-icons/si";
 import { RiSeoFill } from "react-icons/ri";
 
 export default function Projects() {
@@ -23,69 +23,67 @@ export default function Projects() {
         className="text-3xl font-bold text-center mb-4"
         data-aos="fade-up"
       >
-        My Work
+        Client Projects
       </h3>
+
       <p
         className="text-gray-400 text-center max-w-2xl mx-auto mb-12"
         data-aos="fade-up"
         data-aos-delay="150"
       >
-        A collection of full-stack MERN applications and professional websites
-        built for real-world use cases and freelance clients.
+        Real-world business websites built using WordPress and custom coding,
+        focused on performance, SEO, responsiveness, and conversion optimization.
       </p>
 
       {/* Projects Grid */}
-      <div className="grid md:grid-cols-3 gap-8">
+      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
         <Project
-          title="E-Commerce Platform"
-          desc="A complete MERN e-commerce solution featuring product management, authentication, cart, orders, online payments, and an admin dashboard."
+          title="Lotus Fabrication"
+          desc="A professional business and product showcase website for a fabrication company, designed to improve online presence, branding, and customer inquiries."
           tech={[
-            { name: "React", icon: <FaReact /> },
-            { name: "Node.js", icon: <FaNodeJs /> },
-            { name: "MongoDB", icon: <SiMongodb /> },
-            { name: "Stripe", icon: <FaStripe /> },
+            { name: "WordPress", icon: <FaWordpress /> },
+            { name: "Custom HTML", icon: <SiHtml5 /> },
+            { name: "CSS", icon: <SiCss3 /> },
+            { name: "SEO", icon: <RiSeoFill /> },
           ]}
           delay={0}
-          link="#" // placeholder
+          link="https://lotusfabrication.com/"
         />
 
         <Project
-          title="Task Management System"
-          desc="Role-based task management system with JWT authentication, dashboards, CRUD operations, and activity tracking."
+          title="MummaLife"
+          desc="A lifestyle and wellness website built with a clean, user-friendly design and optimized for mobile users and search engines."
           tech={[
-            { name: "React", icon: <FaReact /> },
-            { name: "Express", icon: <SiExpress /> },
-            { name: "MongoDB", icon: <SiMongodb /> },
-            { name: "JWT Auth", icon: <FaNodeJs /> },
+            { name: "WordPress", icon: <FaWordpress /> },
+            { name: "Custom Styling", icon: <SiTailwindcss /> },
+            { name: "SEO", icon: <RiSeoFill /> },
           ]}
           delay={150}
-          link="#" // placeholder
+          link="https://mummalife.com/"
         />
 
         <Project
-          title="Business Website"
-          desc="High-conversion responsive business website optimized for SEO, performance, and lead generation with a modern UI."
+          title="Karigar Creations"
+          desc="An e-commerce-focused website showcasing handcrafted products with a smooth browsing experience and strong visual branding."
           tech={[
-            { name: "React", icon: <FaReact /> },
-            { name: "Tailwind", icon: <SiTailwindcss /> },
+            { name: "WordPress", icon: <FaWordpress /> },
+            { name: "HTML/CSS", icon: <SiHtml5 /> },
             { name: "SEO", icon: <RiSeoFill /> },
           ]}
           delay={300}
-          link="#" // placeholder
+          link="https://karigarcreations.com/"
         />
 
-        {/* New Project: Lotus Fabrication */}
         <Project
-          title="Lotus Fabrication"
-          desc="A professional e-commerce website for Lotus Fabrication showcasing flex banners, posters, product catalogs, and custom ordering. Built for a complete online branding experience."
+          title="Chhavi Shop"
+          desc="A modern online store designed for product display, conversions, and mobile-first shopping experience."
           tech={[
-            { name: "React", icon: <FaReact /> },
-            { name: "Node.js", icon: <FaNodeJs /> },
-            { name: "MongoDB", icon: <SiMongodb /> },
-            { name: "Tailwind", icon: <SiTailwindcss /> },
+            { name: "WordPress", icon: <FaWordpress /> },
+            { name: "Custom CSS", icon: <SiCss3 /> },
+            { name: "SEO", icon: <RiSeoFill /> },
           ]}
           delay={450}
-          link="https://lotusfabrication.com/"
+          link="https://chhavi.shop/"
         />
       </div>
     </section>
@@ -112,16 +110,15 @@ function Project({ title, desc, tech, delay, link }) {
         hover:border-indigo-500/40
       "
     >
-      {/* Project Content */}
       <div>
         <h4 className="text-xl font-semibold mb-3 text-white">
           {title}
         </h4>
+
         <p className="text-gray-400 mb-5 leading-relaxed">
           {desc}
         </p>
 
-        {/* Tech Stack with Icons */}
         <div className="flex flex-wrap gap-3 mb-6">
           {tech.map((item, index) => (
             <span
@@ -145,7 +142,6 @@ function Project({ title, desc, tech, delay, link }) {
         </div>
       </div>
 
-      {/* Button */}
       <a
         href={link}
         target="_blank"
@@ -165,7 +161,7 @@ function Project({ title, desc, tech, delay, link }) {
           transition
         "
       >
-        View Project <FaExternalLinkAlt className="text-sm" />
+        Visit Website <FaExternalLinkAlt className="text-sm" />
       </a>
     </div>
   );
