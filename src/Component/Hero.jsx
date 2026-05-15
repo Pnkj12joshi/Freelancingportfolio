@@ -36,16 +36,15 @@ export default function Hero() {
   </span>
 </h2>
 
-
-          <p
-            data-aos="fade-right"
-            data-aos-delay="150"
-            className="text-gray-400 text-lg md:text-xl max-w-2xl leading-relaxed"
-          >
-            I build modern, scalable, and secure web applications and websites using the MERN stack, WordPress, and other technologies. 
+<p
+  data-aos="fade-right"
+  data-aos-delay="150"
+  className="text-gray-400 text-lg md:text-xl max-w-2xl leading-relaxed text-justify"
+>
+  I build modern, scalable, and secure web applications and websites using the MERN stack, WordPress, and other technologies. 
   I specialize in responsive, SEO-friendly front-end interfaces with React and Tailwind CSS, robust back-end development with Node.js, Express, and MongoDB, 
   and creating engaging UI/UX experiences. I focus on clean architecture, performance, and solutions that help businesses grow online.
-          </p>
+</p>
 
           {/* Highlights */}
           <div
@@ -123,42 +122,53 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* RIGHT – Professional Photo Section */}
-        <div
-          data-aos="fade-left"
-          className="flex justify-center"
-        >
-          <div className="relative group">
-            {/* Glow Ring */}
-            <div className="absolute inset-0 rounded-full bg-indigo-600/30 blur-2xl opacity-70 group-hover:opacity-100 transition"></div>
+    {/* RIGHT – Professional Photo Section */}
+<div
+  data-aos="fade-left"
+  className="flex justify-center"
+>
+  <div className="relative group">
+    
+    {/* Yellow Glow */}
+    <div
+      className="
+        absolute 
+        inset-0 
+        rounded-full 
+        bg-yellow-400/40
+        blur-3xl 
+        scale-110
+        opacity-80 
+        group-hover:opacity-100 
+        transition-all 
+        duration-500
+      "
+    ></div>
 
-            {/* Profile Image */}
-          <img
-  src={profilepic}
-  alt="Pankaj Joshi - MERN Stack Developer"
-  className="
-    relative
-    w-72
-    h-72
-    md:w-96
-    md:h-96
-    rounded-full
-    object-contain
-    object-top
-    bg-gray-900
-    border-4
-    border-indigo-500/40
-    shadow-2xl
-    transition-all
-    duration-500
-    group-hover:scale-105
-    p-4
-  "
-/>
-
-
-          </div>
-        </div>
+    {/* Profile Image */}
+    <img
+      src={profilepic}
+      alt="Pankaj Joshi - MERN Stack Developer"
+      className="
+        relative
+        w-72
+        h-72
+        md:w-96
+        md:h-96
+        rounded-full
+        object-contain
+        object-top
+        bg-gradient-to-b from-yellow-100 to-yellow-300
+        border-8 border-black
+        shadow-2xl
+        transition-all
+        duration-500
+        group-hover:scale-105
+        p-4
+      "
+    />
+  </div>
+</div>
 
       </div>
     </section>
