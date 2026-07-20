@@ -5,6 +5,7 @@ import Skills from "./Component/Skills";
 import Projects from "./Component/Project";
 import Contact from "./Component/Contact";
 import Footer from "./Component/Footer";
+import WhatsAppPopup from "./Component/whatsapp";
 
 export default function App() {
   return (
@@ -15,6 +16,7 @@ export default function App() {
       <Skills />
       <Projects />
       <Contact />
+      <WhatsAppPopup/>
       <Footer />
     </div>
   );

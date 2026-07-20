@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import AOS from "aos";
+import pankajpic from "../assets/Pankaj.png";
 import "aos/dist/aos.css";
 import {
   FaArrowRight,
@@ -174,84 +175,64 @@ export default function Hero() {
         </div>
 
         {/* RIGHT SIDE */}
+{/* RIGHT SIDE */}
 <div
   data-aos="fade-left"
-  className="flex justify-center lg:justify-end lg:pt-8"
+  className="flex justify-center lg:justify-end"
 >
-  <div className="relative">
+  <div className="relative flex items-center justify-center">
 
-    {/* Main Glow */}
-    <div className="absolute inset-0 bg-indigo-500/20 rounded-full blur-[100px] scale-125"></div>
+    {/* Large Purple Glow */}
+    <div className="absolute w-[480px] h-[480px] rounded-full bg-indigo-600/20 blur-[120px] animate-pulse"></div>
 
-    {/* Secondary Glow */}
-    <div className="absolute -bottom-10 -right-10 w-40 h-40 bg-purple-500/20 rounded-full blur-3xl"></div>
+    {/* Blue Glow */}
+    <div className="absolute w-[350px] h-[350px] rounded-full bg-blue-500/20 blur-[90px]"></div>
 
-    {/* Glass Card */}
-    <div
+    {/* Small Purple Glow */}
+    <div className="absolute bottom-10 right-10 w-40 h-40 bg-purple-500/30 rounded-full blur-3xl"></div>
+
+    {/* Decorative Ring */}
+    <div className="absolute w-[430px] h-[430px] rounded-full border border-indigo-500/20"></div>
+
+    {/* Image */}
+    <img
+      src={pankajpic}
+      alt="Pankaj Joshi"
       className="
         relative
-        p-4
-        rounded-[40px]
-        bg-white/5
-        backdrop-blur-xl
-        border border-white/10
-        shadow-[0_20px_60px_rgba(0,0,0,0.5)]
+        z-10
+        w-80
+        md:w-[470px]
+        object-contain
+        drop-shadow-[0_25px_60px_rgba(99,102,241,0.45)]
+        hover:scale-105
+        transition-all
+        duration-500
+      "
+    />
+
+    {/* Availability Badge */}
+    <div
+      className="
+        absolute
+        bottom-8
+        right-0
+        z-20
+        px-5
+        py-3
+        rounded-full
+        bg-[#0F172A]/80
+        backdrop-blur-lg
+        border
+        border-green-500/40
+        shadow-xl
       "
     >
-      {/* Experience Badge */}
-      {/* <div
-        className="
-          absolute
-          -top-5
-          -left-5
-          px-4
-          py-2
-          rounded-2xl
-          bg-gray-900/80
-          backdrop-blur-md
-          border border-gray-700
-          shadow-lg
-        "
-      >
-      </div> */}
-
-      {/* Availability Badge */}
-      <div
-        className="
-          absolute
-          -bottom-5
-          -right-5
-          px-4
-          py-2
-          rounded-2xl
-          bg-gray-900/80
-          backdrop-blur-md
-          border border-green-500/40
-          shadow-lg
-        "
-      >
-        <p className="text-green-400 font-medium">
-          🟢 Available for Freelance
-        </p>
-      </div>
-
-      {/* Image */}
-      <img
-        src={profilepic}
-        alt="Pankaj Joshi"
-        className="
-          w-72
-          h-72
-          md:w-[420px]
-          md:h-[420px]
-          object-contain
-          rounded-[30px]
-          transition-all
-          duration-500
-          hover:scale-105
-        "
-      />
+      <p className="text-green-400 font-semibold">
+        🟢 Available for Freelance
+      </p>
     </div>
+
   </div>
 </div>
 
